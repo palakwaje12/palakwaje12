@@ -110,27 +110,6 @@ Data analysis and visualization project using Python, Excel and Power BI.
 - Gain software development internship experience
 
 ---
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=palakwaje12&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=palakwaje12&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-</p>
-
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true" width="95%" alt="Contribution Activity Graph" />
-</p>
-
-
 ## 📫 Connect With Me
 
 💼 LinkedIn: linkedin.com/in/palak-waje-031107370/
