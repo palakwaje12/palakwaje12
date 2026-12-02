@@ -22,24 +22,48 @@ I enjoy turning concepts into working applications, solving programming problems
 
 
 ---
-
 ## 🛠️ Tech Stack
 
 \<h3 align="center">💻 Languages\</h3>
 
-\<p align="center">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg)"        width="45" height="45" title="C"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg)"        width="45" height="45" title="C++"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg)"        width="45" height="45" title="Java"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg)"        width="45" height="45" title="Python"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg)"        width="45" height="45" title="SQL"/> \</p>
+\<p align="center">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg)" width="50" height="50" alt="C" title="C"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg)" width="50" height="50" alt="C++" title="C++"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg)" width="50" height="50" alt="Java" title="Java"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg)" width="50" height="50" alt="Python" title="Python"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg)" width="50" height="50" alt="MySQL" title="MySQL"/> \</p>
+
+\<p align="center">   C \&nbsp;\&nbsp; C++ \&nbsp;\&nbsp; Java \&nbsp;\&nbsp; Python \&nbsp;\&nbsp; MySQL \</p>
+
+---
 
 \<h3 align="center">🌐 Web & Backend\</h3>
 
-\<p align="center">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg)"        width="45" height="45" title="HTML5"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg)"        width="45" height="45" title="CSS3"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg)"        width="45" height="45" title="JavaScript"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg)"        width="45" height="45" title="FastAPI"/> \</p>
+\<p align="center">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg)" width="50" height="50" alt="HTML5" title="HTML5"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg)" width="50" height="50" alt="CSS3" title="CSS3"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg)" width="50" height="50" alt="JavaScript" title="JavaScript"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg)" width="50" height="50" alt="FastAPI" title="FastAPI"/> \</p>
+
+\<p align="center">   HTML5 \&nbsp;\&nbsp; CSS3 \&nbsp;\&nbsp; JavaScript \&nbsp;\&nbsp; FastAPI \</p>
+
+---
 
 \<h3 align="center">📊 Data & Machine Learning\</h3>
 
-\<p align="center">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg)"        width="45" height="45" title="NumPy"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg)"        width="45" height="45" title="Pandas"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg)"        width="45" height="45" title="Matplotlib"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg)"        width="45" height="45" title="Scikit-learn"/> \</p>
+\<p align="center">
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg)" width="50" height="50" alt="NumPy" title="NumPy"/>
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg)" width="50" height="50" alt="Pandas" title="Pandas"/>
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg)" width="50" height="50" alt="Matplotlib" title="Matplotlib"/>
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg)" width="50" height="50" alt="Scikit-learn" title="Scikit-learn"/>
+\</p>
+
+\<p align="center">
+&#x20; NumPy \&nbsp;\&nbsp; Pandas \&nbsp;\&nbsp; Matplotlib \&nbsp;\&nbsp; Scikit-learn
+\</p>
+
+---
 
 \<h3 align="center">🧰 Tools\</h3>
 
-\<p align="center">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg)"        width="45" height="45" title="Git"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg)"        width="45" height="45" title="GitHub"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg)"        width="45" height="45" title="VS Code"/> \</p>
+\<p align="center">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg)" width="50" height="50" alt="Git" title="Git"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg)" width="50" height="50" alt="GitHub" title="GitHub"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg)" width="50" height="50" alt="VS Code" title="VS Code"/> \</p>
+
+\<p align="center">   Git \&nbsp;\&nbsp; GitHub \&nbsp;\&nbsp; VS Code \</p>
+
+---
+
+
 
 ---
 
