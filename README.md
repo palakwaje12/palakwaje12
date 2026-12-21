@@ -99,19 +99,6 @@ A data-focused project for analysing environmental and pollution data and workin
 
 ---
 
-### 👤 Face Recognition System
-
-A computer vision project focused on identifying and recognizing faces from images or camera input.
-
-**Focus Areas:**
-
-- 🐍 Python
-- 👁️ Computer Vision
-- 🧠 Face Recognition
-- 📷 Image Processing
-
----
-
 ### 🏫 CrowdCast — Campus Crowd Prediction System
 
 A Software Engineering project designed to help students estimate crowd levels in campus facilities such as **canteens, libraries, and other common areas**.
